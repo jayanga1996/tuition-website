@@ -18,7 +18,7 @@ import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 
 const navigation = [
-  { name: "Dashboard", href: "/admin", icon: LayoutDashboard },
+  { name: "Dashboard", href: "/admin/dashboard", icon: LayoutDashboard },
   { name: "Timetable", href: "/admin/timetable", icon: Calendar },
   { name: "Banners", href: "/admin/banners", icon: Image },
   { name: "Notes", href: "/admin/notes", icon: FileText },
