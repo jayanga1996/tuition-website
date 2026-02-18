@@ -12,9 +12,12 @@ interface Note {
   subject: string
   grade: string
   fileUrl: string
+  fileName?: string
   fileSize?: string
   createdAt: Date
   description?: string
+  topic?: string
+  views?: number
 }
 
 interface NoteCardProps {

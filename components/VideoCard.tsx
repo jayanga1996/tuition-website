@@ -16,6 +16,8 @@ interface Video {
   duration?: string
   createdAt: Date
   description?: string
+  topic?: string
+  views?: number
 }
 
 interface VideoCardProps {

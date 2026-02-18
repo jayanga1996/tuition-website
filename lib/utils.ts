@@ -23,3 +23,7 @@ export function formatFileSize(bytes: number): string {
   
   return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i]
 }
+
+export function nullToUndefined<T>(value: T | null): T | undefined {
+  return value === null ? undefined : value
+}
