@@ -95,7 +95,7 @@ export default function TimetableGrid({
                             {slot.subject}
                           </p>
                           <p className="text-xs opacity-80">
-                            Grade {slot.grade}
+                            {slot.grade.startsWith('Grade') ? slot.grade : `Grade ${slot.grade}`}
                           </p>
                         </div>
                         <p className="text-xs font-medium mt-1">

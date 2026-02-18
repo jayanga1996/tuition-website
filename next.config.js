@@ -5,10 +5,17 @@ const nextConfig = {
       {
         protocol: 'https',
         hostname: 'uploadthing.com',
+        pathname: '/**',
       },
       {
         protocol: 'https',
         hostname: 'utfs.io',
+        pathname: '/f/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'images.unsplash.com',
+        pathname: '/**',
       },
     ],
   },

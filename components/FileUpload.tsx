@@ -73,7 +73,7 @@ export default function FileUpload({
 
   const { getRootProps, getInputProps, isDragActive } = useDropzone({
     onDrop,
-    accept: accept.split(',').reduce((acc, type) => ({ ...acc, [type.trim()]: [] }), {}),
+    accept: Object.fromEntries(accept.split(',').map(type => [type.trim(), []])),
     maxSize,
     maxFiles
   })

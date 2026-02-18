@@ -155,7 +155,7 @@ export default function VideoDetailPage() {
                       className="w-full h-full"
                       controls
                       controlsList="nodownload"
-                      poster={video.thumbnailUrl || undefined}
+                      poster={video.thumbnailUrl ?? undefined}
                     >
                       <source src={video.videoUrl} type="video/mp4" />
                       <source src={video.videoUrl} type="video/webm" />
